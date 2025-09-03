@@ -1,4 +1,4 @@
-# Template Extension Specification
+# Synonyms Extension Specification
 
 - **Title:** Synonyms Specifications
 - **Identifier:** <https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json>
