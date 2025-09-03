@@ -26,7 +26,7 @@
                 {
                   "$comment": "Require fields here for Item Properties.",
                   "required": [
-                    "template:new_field"
+                    "synonym:squid_identifier"
                   ]
                 },
                 {
@@ -70,7 +70,7 @@
             {
               "$comment": "Require fields here for Collections (top-level).",
               "required": [
-                "template:new_field"
+                "synonym:squid_identifier"
               ]
             },
             {
@@ -160,46 +160,32 @@
     "require_any_field": {
       "$comment": "Please list all fields here so that we can force the existence of one of them in other parts of the schemas.",
       "anyOf": [
-        {"required": ["template:new_field"]},
-        {"required": ["template:xyz"]},
-        {"required": ["template:another_one"]}
+        {"required": ["synonym:squid_identifier",
+        "synonym:icao_identifier",
+        "synonym:wmo_identifier",
+        "synonym:cds_identifier"
+        ]}
       ]
     },
     "fields": {
       "$comment": "Add your new fields here. Don't require them here, do that above in the corresponding schema.",
       "type": "object",
       "properties": {
-        "template:new_field": {
+        "synonym:squid_identifier": {
           "type": "string"
         },
-        "template:xyz": {
-          "type": "object",
-          "required": [
-            "x",
-            "y",
-            "z"
-          ],
-          "properties": {
-            "x": {
-              "type": "number"
-            },
-            "y": {
-              "type": "number"
-            },
-            "z": {
-              "type": "number"
-            }
-          }
+        "synonym:icao_identifier": {
+          "type": "string"
         },
-        "template:another_one": {
-          "type": "array",
-          "items": {
-            "type": "number"
-          }
-        }
-      },
+        "synonym:wmo_identifier": {
+          "type": "string"
+        },
+        "synonym:cds_identifier": {
+          "type": "string"
+        },
+
       "patternProperties": {
-        "^(?!template:)": {
+        "^(?!synonym:)": {
           "$comment": "Above, change `template` to the prefix of this extension"
         }
       },

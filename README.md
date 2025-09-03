@@ -1,14 +1,14 @@
 # Template Extension Specification
 
-- **Title:** Template
-- **Identifier:** <https://stac-extensions.github.io/template/v1.0.0/schema.json>
-- **Field Name Prefix:** template
-- **Scope:** Item, Collection
+- **Title:** Synonyms Specifications
+- **Identifier:** <https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json>
+- **Field Name Prefix:** synonym
+- **Scope:** Item, Collection, Assets
 - **Extension [Maturity Classification](https://github.com/radiantearth/stac-spec/tree/master/extensions/README.md#extension-maturity):** Proposal
-- **Owner**: @your-gh-handles @person2
+- **Owner**: @drandyziegler
 
-This document explains the Template Extension to the [SpatioTemporal Asset Catalog](https://github.com/radiantearth/stac-spec) (STAC) specification.
-This is the place to add a short introduction.
+This document explains the Synonym Extension to the [SpatioTemporal Asset Catalog](https://github.com/radiantearth/stac-spec) (STAC) specification.
+Many different labelling schemes are in use that refer to the exact same object and/or location. The objects can be weather or ocean observing station that are stationary or moving. Also the labels can refer to a spatial definition on earth such as a point or a shape.
 
 - Examples:
   - [Item example](examples/item.json): Shows the basic usage of the extension in a STAC Item
@@ -26,36 +26,19 @@ The fields in the table below can be used in these parts of STAC documents:
 - [x] Assets (for both Collections and Items, incl. Item Asset Definitions in Collections)
 - [ ] Links
 
-| Field Name           | Type                      | Description                                  |
-| -------------------- | ------------------------- | -------------------------------------------- |
-| template:new_field   | string                    | **REQUIRED**. Describe the required field... |
-| template:xyz         | [XYZ Object](#xyz-object) | Describe the field...                        |
-| template:another_one | \[number]                 | Describe the field...                        |
+| Field Name               | Type   | Description                                  |
+| ------------------------ | ------ | -------------------------------------------- |
+| synonym:squid_identifier | string | **REQUIRED**. Number used to link to same label in all other naming schemes |
+| synonym:icao_identifier  | string | ICAO labelling scheme with a 4 letter number, e.g. NZWN                     |
+| synonym:wmo_identifier   | string | WMO labelling scheme with a 5 digit number, e.g. 93439                      |
+| synonym:cds_identifier   | string | CDS labelling scheme `Siinnnnnn`, e.g. SNZ00001                             |
 
 ### Additional Field Information
 
-#### template:new_field
+#### synonym:squid_identifier
 
-This is a much more detailed description of the field `template:new_field`...
+The field `synonym:squid_identifier` will start labelling stations and locations starting with a value of 1,000,000 and then incrementing values for each new identifier required.
 
-### XYZ Object
-
-This is the introduction for the purpose and the content of the XYZ Object...
-
-| Field Name | Type   | Description                                  |
-| ---------- | ------ | -------------------------------------------- |
-| x          | number | **REQUIRED**. Describe the required field... |
-| y          | number | **REQUIRED**. Describe the required field... |
-| z          | number | **REQUIRED**. Describe the required field... |
-
-## Relation types
-
-The following types should be used as applicable `rel` types in the
-[Link Object](https://github.com/radiantearth/stac-spec/tree/master/item-spec/item-spec.md#link-object).
-
-| Type           | Description                           |
-| -------------- | ------------------------------------- |
-| fancy-rel-type | This link points to a fancy resource. |
 
 ## Contributing
 
