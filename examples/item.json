@@ -1,8 +1,5 @@
 {
   "stac_version": "1.0.0",
-  "stac_extensions": [
-    "https://stac-extensions.github.io/template/v1.0.0/schema.json"
-  ],
   "type": "Feature",
   "id": "item",
   "bbox": [
@@ -40,7 +37,10 @@
   },
   "properties": {
     "datetime": "2020-12-11T22:38:32Z",
-    "template:new_field": "test",
+    "synonym:squid_identifier": "1000001",
+    "synonym:icao_identifier": "NZWN",
+    "synonym:wmo_identifier": "93439",
+    "synonym:cds_identifier": "SNZ000001",
     "template:xyz": {
       "x": 1,
       "y": 2,

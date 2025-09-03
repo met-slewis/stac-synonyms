@@ -8,7 +8,9 @@
 - **Owner**: @drandyziegler
 
 This document explains the Synonym Extension to the [SpatioTemporal Asset Catalog](https://github.com/radiantearth/stac-spec) (STAC) specification.
-Many different labelling schemes are in use that refer to the exact same object and/or location. The objects can be weather or ocean observing station that are stationary or moving. Also the labels can refer to a spatial definition on earth such as a point or a shape.
+Many different labelling schemes are in use that refer to the exact same object and/or location. The objects can be weather or 
+ocean observing station that are stationary or moving. Also the labels can refer to a spatial definition on earth such as a 
+point or a shape.
 
 - Examples:
   - [Item example](examples/item.json): Shows the basic usage of the extension in a STAC Item
@@ -37,8 +39,8 @@ The fields in the table below can be used in these parts of STAC documents:
 
 #### synonym:squid_identifier
 
-The field `synonym:squid_identifier` will start labelling stations and locations starting with a value of 1,000,000 and then incrementing values for each new identifier required.
-
+The field `synonym:squid_identifier` will start labelling stations and locations starting with a value of 
+1,000,000 and then incrementing values for each new identifier required.
 
 ## Contributing
 
