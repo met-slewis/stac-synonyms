@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://stac-extensions.github.io/template/v1.0.0/schema.json#",
+  "$id": "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json#",
   "title": "Template Extension",
   "description": "STAC Template Extension for STAC Items and STAC Collections.",
   "oneOf": [
@@ -152,7 +152,7 @@
         "stac_extensions": {
           "type": "array",
           "contains": {
-            "const": "https://stac-extensions.github.io/template/v1.0.0/schema.json"
+            "const": "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
           }
         }
       }
@@ -160,10 +160,14 @@
     "require_any_field": {
       "$comment": "Please list all fields here so that we can force the existence of one of them in other parts of the schemas.",
       "anyOf": [
-        {"required": ["synonym:squid_identifier",
-        "synonym:icao_identifier",
-        "synonym:wmo_identifier",
-        "synonym:cds_identifier"
+        {"required": [
+          "synonym:squid",
+          "synonym:icao_identifier",
+          "synonym:wmo_identifier",
+          "synonym:cds_identifier",
+          "synonym:niwa_station_number",
+          "synonym:niwa_location_identifier",
+          "synonym:scheme"
         ]}
       ]
     },
@@ -171,7 +175,7 @@
       "$comment": "Add your new fields here. Don't require them here, do that above in the corresponding schema.",
       "type": "object",
       "properties": {
-        "synonym:squid_identifier": {
+        "synonym:squid": {
           "type": "string"
         },
         "synonym:icao_identifier": {
@@ -183,7 +187,24 @@
         "synonym:cds_identifier": {
           "type": "string"
         },
-
+        "synonym:niwa_station_number": {
+          "type": "string"
+        },
+        "synonym:niwa_location_identifier": {
+          "type": "string"
+        },
+        "synonym:scheme": {
+          "type": "string",
+          "enum": [
+            "ICAO",
+            "WMO",
+            "CDS",
+            "SQUID",
+            "NIWA_STATION_NUMBER",
+            "NIWA_LOCATION_IDENTIFIER"
+          ]
+        }
+      },
       "patternProperties": {
         "^(?!synonym:)": {
           "$comment": "Above, change `template` to the prefix of this extension"

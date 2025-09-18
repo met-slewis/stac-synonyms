@@ -28,19 +28,36 @@ The fields in the table below can be used in these parts of STAC documents:
 - [x] Assets (for both Collections and Items, incl. Item Asset Definitions in Collections)
 - [ ] Links
 
-| Field Name               | Type   | Description                                  |
-| ------------------------ | ------ | -------------------------------------------- |
-| synonym:squid_identifier | string | **REQUIRED**. Number used to link to same label in all other naming schemes |
-| synonym:icao_identifier  | string | ICAO labelling scheme with a 4 letter number, e.g. NZWN                     |
-| synonym:wmo_identifier   | string | WMO labelling scheme with a 5 digit number, e.g. 93439                      |
-| synonym:cds_identifier   | string | CDS labelling scheme `Siinnnnnn`, e.g. SNZ00001                             |
+| Field Name                     | Type           | Description                                                                                 |
+|-------------------------------|----------------|---------------------------------------------------------------------------------------------|
+| synonym:squid       | string         | **REQUIRED**. Number used to link to same label in all other naming schemes                 |
+| synonym:icao_identifier        | string         | ICAO labelling scheme with a 4 letter number, e.g. NZWN                                     |
+| synonym:wmo_identifier         | string         | WMO labelling scheme with a 5 digit number, e.g. 93439                                      |
+| synonym:cds_identifier         | string         | CDS labelling scheme `Siinnnnnn`, e.g. SNZ00001                                             |
+| synonym:niwa_station_number    | string         | NIWA SIMS station number, e.g. 142725                                                       |
+| synonym:niwa_location_identifier | string       | NIWA location ID as used in SIMS URL, e.g. 9018                                             |
+| synonym:scheme                 | string (enum)  | The naming scheme used for the identifier. Allowed values: `ICAO`, `WMO`, `CDS`, `SQUID`, `NIWA_STATION_NUMBER`, `NIWA_LOCATION_IDENTIFIER` |
+
 
 ### Additional Field Information
 
-#### synonym:squid_identifier
+#### synonym:squid
 
-The field `synonym:squid_identifier` will start labelling stations and locations starting with a value of 
+The field `synonym:squid` will start labelling stations and locations starting with a value of 
 1,000,000 and then incrementing values for each new identifier required.
+
+#### synonym:scheme
+
+The `synonym:scheme` must be one of the following enumerated string values:
+
+- `ICAO` — International Civil Aviation Organization scheme (e.g., NZWN)
+- `WMO` — World Meteorological Organization scheme (e.g., 93439)
+- `CDS` — Climate Data Store scheme (e.g., SNZ00001)
+- `SQUID` — Synonyms extension unique identifier scheme (e.g., 1000000)
+- `NIWA_STATION_NUMBER` — NIWA SIMS station number (e.g., 142725)
+- `NIWA_LOCATION_IDENTIFIER` — NIWA location ID as used in SIMS URL (e.g., 9018)
+
+This field describes which naming scheme is being used within a dataset as identifier.
 
 ## Contributing
 
