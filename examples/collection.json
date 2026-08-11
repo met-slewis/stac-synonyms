@@ -1,7 +1,7 @@
 {
   "stac_version": "1.0.0",
   "stac_extensions": [
-    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
   ],
   "type": "Collection",
   "id": "collection",
@@ -28,21 +28,11 @@
       ]
     }
   },
-  "template:new_field": "test",
-  "template:xyz": {
-    "x": 1,
-    "y": 2,
-    "z": 3
-  },
-  "template:another_one": [
-    1,
-    2,
-    3
-  ],
+  "synonym:squid_identifier": "1000001",
   "assets": {
     "example": {
       "href": "https://example.com/examples/file.xyz",
-      "template:new_field": "test"
+      "synonym:squid_identifier": "1000001"
     }
   },
   "item_assets": {
@@ -50,7 +40,7 @@
       "roles": [
         "data"
       ],
-      "template:new_field": "test"
+      "synonym:squid_identifier": "1000001"
     }
   },
   "summaries": {

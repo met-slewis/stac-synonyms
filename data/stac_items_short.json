@@ -1,0 +1,444 @@
+[
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "93675",
+    "bbox": [
+      173.5992,
+      -42.42601,
+      173.5992,
+      -42.42601
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        173.5992,
+        -42.42601
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Kaikoura Aero AWS",
+      "description": "Kaikoura Aero AWS - AWS",
+      "synonym:icao_identifier": "NZKIT",
+      "synonym:wmo_identifier": "93675",
+      "synonym:squid": "1000001",
+      "synonym:ice_identifier": "93675"
+    },
+    "links": [
+      {
+        "href": "./item_93675.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "NZMPN",
+    "bbox": [
+      167.275,
+      -45.525,
+      167.275,
+      -45.525
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        167.275,
+        -45.525
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Manapouri W Arm EWS",
+      "description": "Manapouri W Arm EWS - Spot",
+      "synonym:icao_identifier": "NZMPN",
+      "synonym:squid": "1000002",
+      "synonym:ice_identifier": "NZMPN"
+    },
+    "links": [
+      {
+        "href": "./item_NZMPN.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "SNZ000496",
+    "bbox": [
+      174.0267,
+      -36.115,
+      174.0267,
+      -36.115
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        174.0267,
+        -36.115
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Te Puna Mauri o Omaru Solar",
+      "description": "Te Puna Mauri o Omaru Solar - Spot",
+      "synonym:cds_identifier": "SNZ000496",
+      "synonym:squid": "1000003",
+      "synonym:ice_identifier": "SNZ000496"
+    },
+    "links": [
+      {
+        "href": "./item_SNZ000496.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "SAU000604",
+    "bbox": [
+      145.04,
+      -38.22,
+      145.04,
+      -38.22
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        145.04,
+        -38.22
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Mornington Peninsula",
+      "description": "Mornington Peninsula - Spot",
+      "synonym:cds_identifier": "SAU000604",
+      "synonym:wmo_identifier": "90485",
+      "synonym:squid": "1000004",
+      "synonym:ice_identifier": "SAU000604"
+    },
+    "links": [
+      {
+        "href": "./item_SAU000604.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "94365",
+    "bbox": [
+      148.555,
+      -20.4925,
+      148.555,
+      -20.4925
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        148.555,
+        -20.4925
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Proserpine Airport",
+      "description": "Proserpine Airport - AWS",
+      "synonym:icao_identifier": "YBPN",
+      "synonym:cds_identifier": "SAU000398",
+      "synonym:wmo_identifier": "94365",
+      "synonym:squid": "1000005",
+      "synonym:ice_identifier": "94365"
+    },
+    "links": [
+      {
+        "href": "./item_94365.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "SAU000589",
+    "bbox": [
+      144.453,
+      -37.247,
+      144.453,
+      -37.247
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        144.453,
+        -37.247
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Kyneton ",
+      "description": "Kyneton  - Spot",
+      "synonym:cds_identifier": "SAU000589",
+      "synonym:wmo_identifier": "90783",
+      "synonym:squid": "1000006",
+      "synonym:ice_identifier": "SAU000589"
+    },
+    "links": [
+      {
+        "href": "./item_SAU000589.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "SAU000635",
+    "bbox": [
+      145.932,
+      -38.161,
+      145.932,
+      -38.161
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        145.932,
+        -38.161
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Warragul",
+      "description": "Warragul - Spot",
+      "synonym:cds_identifier": "SAU000635",
+      "synonym:wmo_identifier": "90787",
+      "synonym:squid": "1000007",
+      "synonym:ice_identifier": "SAU000635"
+    },
+    "links": [
+      {
+        "href": "./item_SAU000635.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "SAU000576",
+    "bbox": [
+      145.858,
+      -38.137,
+      145.858,
+      -38.137
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        145.858,
+        -38.137
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Drouin",
+      "description": "Drouin - Spot",
+      "synonym:cds_identifier": "SAU000576",
+      "synonym:squid": "1000008",
+      "synonym:ice_identifier": "SAU000576"
+    },
+    "links": [
+      {
+        "href": "./item_SAU000576.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "94356",
+    "bbox": [
+      146.2708,
+      -20.0464,
+      146.2708,
+      -20.0464
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        146.2708,
+        -20.0464
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Charters Towers Airport Comparison",
+      "description": "Charters Towers Airport Comparison - Manual Station",
+      "synonym:cds_identifier": "SAU000329",
+      "synonym:wmo_identifier": "94356",
+      "synonym:squid": "1000009",
+      "synonym:ice_identifier": "94356"
+    },
+    "links": [
+      {
+        "href": "./item_94356.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "94846",
+    "bbox": [
+      144.088,
+      -38.458,
+      144.088,
+      -38.458
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        144.088,
+        -38.458
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Aireys Inlet",
+      "description": "Aireys Inlet - AWS",
+      "synonym:cds_identifier": "SAU000556",
+      "synonym:wmo_identifier": "94846",
+      "synonym:squid": "1000010",
+      "synonym:ice_identifier": "94846"
+    },
+    "links": [
+      {
+        "href": "./item_94846.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "94115",
+    "bbox": [
+      146.2714,
+      -20.0432,
+      146.2714,
+      -20.0432
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        146.2714,
+        -20.0432
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Charters Towers Airport AWS",
+      "description": "Charters Towers Airport AWS - AWS",
+      "synonym:icao_identifier": "YCHT",
+      "synonym:wmo_identifier": "94115",
+      "synonym:squid": "1000011",
+      "synonym:ice_identifier": "94115"
+    },
+    "links": [
+      {
+        "href": "./item_94115.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  },
+  {
+    "stac_version": "1.0.0",
+    "stac_extensions": [
+      "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+    ],
+    "type": "Feature",
+    "id": "SAU001080",
+    "bbox": [
+      143.975,
+      -38.54,
+      143.975,
+      -38.54
+    ],
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        143.975,
+        -38.54
+      ]
+    },
+    "properties": {
+      "datetime": "2025-09-19T03:37:10Z",
+      "title": "Lorne",
+      "description": "Lorne - Spot",
+      "synonym:cds_identifier": "SAU001080",
+      "synonym:squid": "1000012",
+      "synonym:ice_identifier": "SAU001080"
+    },
+    "links": [
+      {
+        "href": "./item_SAU001080.json",
+        "rel": "self"
+      }
+    ],
+    "assets": {}
+  }
+]
+ 

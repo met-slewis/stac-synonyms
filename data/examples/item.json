@@ -1,0 +1,61 @@
+{
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://myhat.net/stac/schema.json"
+  ],
+  "type": "Feature",
+  "id": "item",
+  "collection": "locations",
+  "bbox": [
+    172.9,
+    1.3,
+    173,
+    1.4
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          172.9,
+          1.3
+        ],
+        [
+          173,
+          1.3
+        ],
+        [
+          173,
+          1.4
+        ],
+        [
+          172.9,
+          1.4
+        ],
+        [
+          172.9,
+          1.3
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2020-12-11T22:38:32Z",
+    "synonym:squid_identifier": "9000001",
+    "synonym:icao_identifier": "NZWN",
+    "synonym:wmo_identifier": "93439",
+    "synonym:cds_identifier": "SNZ000001"
+  },
+  "links": [
+    {
+      "href": "https://example.com/examples/item.json",
+      "rel": "self"
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "https://example.com/examples/file.xyz",
+      "synonym:squid_identifier": "1000001"
+    }
+  }
+}

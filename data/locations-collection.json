@@ -1,0 +1,23 @@
+{
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/stac-synonyms/v1.0.0/schema.json"
+  ],
+  "type": "Collection",
+  "id": "locationsv2",
+  "title": "Weather Station Locations",
+  "description": "Collection of weather station and observation point locations with synonym identifiers",
+  "license": "CC0-1.0",
+  "extent": {
+    "spatial": {"bbox": [[-180, -90, 180, 90]]},
+    "temporal": {"interval": [["1900-01-01T00:00:00Z", null]]}
+  },
+  "synonym:squid_identifier": "1000000",
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://stac-simon.tarawera.metcloudservices.com/collections/locations"
+    }
+  ]
+}
+
